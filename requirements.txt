@@ -1,1 +1,1 @@
-vkwave>=2.1.0
+git+https://github.com/timoniq/vkwave.git@v2.1.0
