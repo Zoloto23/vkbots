@@ -1,1 +1,2 @@
-git+https://github.com/timoniq/vkwave.git@v2.1.0
+vkbottle>=4.0.0
+aiohttp>=3.8.0
